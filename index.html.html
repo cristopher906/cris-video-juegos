@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pagina de juegos - Página Oficial de cris</title>
+    <style>
+        /* ==== ESTILOS GENERALES ==== */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #0a0a0a;
+            color: #f1f1f1;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #111, #222);
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 2em;
+            color: #ff4747;
+            margin: 0;
+        }
+
+        nav a {
+            color: #f1f1f1;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff4747;
+        }
+
+        /* ==== SECCIÓN HERO ==== */
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1606112219348-204d7d8b94ee?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 3.5em;
+            color: #fff;
+            text-shadow: 2px 2px 10px #000;
+        }
+
+        .hero button {
+            margin-top: 20px;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            background-color: #ff4747;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #ff2e2e;
+        }
+
+        /* ==== SECCIÓN DESCRIPCIÓN ==== */
+        .content {
+            padding: 60px 100px;
+            text-align: center;
+        }
+
+        .content h3 {
+            color: #ff4747;
+            font-size: 2em;
+        }
+
+        .content p {
+            max-width: 800px;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+
+        /* ==== GALERÍA ==== */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ==== FOOTER ==== */
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 60px;
+        }
+
+        footer p {
+            color: #777;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>videojuegos</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#historia">Historia</a>
+            <a href="#galeria">Galería</a>
+            <a href="#descargar">Descargar</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div>
+            <h2>Entra en el mundo de los juegos</h2>
+            <button onclick="alert('Próximamente disponible para descarga')">Jugar Ahora</button>
+        </div>
+    </section>
+
+    <section class="content" id="historia">
+        <h3>La historia</h3>
+        <p>
+            En un mundo cubierto por la oscuridad, un héroe olvidado debe enfrentarse a criaturas ancestrales
+            para restaurar la luz. Explora templos malditos, resuelve enigmas y descubre los secretos que
+            se esconden tras las sombras.
+        </p>
+    </section>
+
+    <section class="content" id="galeria">
+        <h3>Galería</h3>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1606112219348-204d7d8b94ee?auto=format&fit=crop&w=600&q=60" alt="Escena 1">
+            <img src="https://media.istockphoto.com/id/1560833158/es/foto/controlador-de-juego-con-teclado-iluminado-de-color-p%C3%BArpura-en-medio-de-varios-dispositivos.jpg?s=612x612&w=0&k=20&c=VcOavuq_yYYY_prnW6qehysZIA_xxCKOYiTtPUR0XyI=" alt="Escena 2">
+            <img src="https://media.istockphoto.com/id/1448737609/es/foto/sobre-el-%C3%A1ngulo-del-hombro-de-una-joven-jugadora-que-gana-en-un-videojuego-en-una-computadora.jpg?s=612x612&w=0&k=20&c=MSCq1zNYiAOpeOtrlr0GrahfOxs91RCCpK1-2CtmI5I=" alt="Escena 3">
+        </div>
+    </section>
+
+    <section class="content" id="descargar">
+        <h3>Descargar</h3>
+        <p>Disponible próximamente para PC, Xbox y PlayStation.</p>
+        <button onclick="alert('Disponible en 2026')">Descargar Demo</button>
+    </section>
+
+    <footer>
+        <p>&copy; cris estudios 2025 - Todos los derechos autorizados</p>
+    </footer>
+
+</body>
+</html>
+
+
